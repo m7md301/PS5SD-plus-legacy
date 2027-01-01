@@ -281,7 +281,7 @@ int main(int argc, char ** argv) {
     ok = capture("01-loading", 0, -1) && ok;
 
     // 2. Ready, nothing generated yet; the address is known.
-    status.set_address("192.168.1.50");
+    status.set_address("192.0.2.50");
     status.set_memory(9.6, 11.44);
     status.log(log[3]);
     status.log(log[4]);
